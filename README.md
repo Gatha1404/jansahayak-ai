@@ -3,6 +3,11 @@
 A React + Vite civic grievance reporting demo. Reports are stored in browser
 LocalStorage; no API server or database is required.
 
+## Live demo
+
+The app is published on GitHub Pages at
+https://gatha1404.github.io/jansahayak-ai/.
+
 ## Run locally
 
 ```sh
