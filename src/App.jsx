@@ -9,6 +9,7 @@ import {
 const STORAGE_KEY = "jansahayak-reports-v1";
 const ROLE_STORAGE_KEY = "jansahayak-demo-role-v1";
 const MOCK_LOCATION = { lat: 19.076, lng: 72.8777, label: "Andheri East, Mumbai" };
+const publicImage = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 const SEED_REPORTS = [
   { id: "JSA-2026-104", category: "Roads & Potholes", issue: "Deep pothole near the bus stop, difficult for two-wheelers to cross.", ward: "Ward 72 · Andheri East", location: "Andheri East, Mumbai", lat: 19.1197, lng: 72.8468, department: "Municipal PWD", severity: "High", status: "In Progress", date: "Today, 9:42 AM", citizen: "Aarav M.", icon: "road", updates: 3 },
   { id: "JSA-2026-103", category: "Waste Management", issue: "Garbage has not been collected from the corner for several days.", ward: "Ward 14 · Shivajinagar", location: "Shivajinagar, Pune", lat: 18.5308, lng: 73.8475, department: "Solid Waste Dept.", severity: "Medium", status: "Pending", date: "Today, 8:16 AM", citizen: "Priya K.", icon: "waste", updates: 1 },
@@ -56,8 +57,8 @@ function IconFor({ kind, size = 18 }) {
 
 function getTrackerImage(report) {
   if (report.photo) return report.photo;
-  if (report.icon === "road") return "/images/road-pothole.svg";
-  if (report.icon === "light") return "/images/streetlight.svg";
+  if (report.icon === "road") return publicImage("road-pothole.svg");
+  if (report.icon === "light") return publicImage("streetlight.svg");
   return "";
 }
 
@@ -67,13 +68,13 @@ function getResolutionImage(report, stage) {
   }
   if (report.icon === "road") {
     return stage === "before"
-      ? { src: "/images/road-pothole.svg", alt: "Pothole before road repair" }
-      : { src: "/images/road-repaired.svg", alt: "Road after pothole repair" };
+      ? { src: publicImage("road-pothole.svg"), alt: "Pothole before road repair" }
+      : { src: publicImage("road-repaired.svg"), alt: "Road after pothole repair" };
   }
   if (report.icon === "light") {
     return stage === "before"
-      ? { src: "/images/streetlight-broken.svg", alt: "Streetlight before repair, switched off" }
-      : { src: "/images/streetlight.svg", alt: "Streetlight after repair, switched on" };
+      ? { src: publicImage("streetlight-broken.svg"), alt: "Streetlight before repair, switched off" }
+      : { src: publicImage("streetlight.svg"), alt: "Streetlight after repair, switched on" };
   }
   return null;
 }
@@ -481,7 +482,7 @@ function App() {
                   <div className="step-top"><span className="step-number">01</span><span className="step-icon"><Camera size={19} /></span></div>
                   <h3>Snap what you see</h3>
                   <p>Share a photo, add a few details and pin the location. It takes less than a minute.</p>
-                  <div className="step-preview capture-preview"><img src="/images/road-pothole.svg" alt="Example photo of a pothole on a city road" /><span className="capture-chip"><Camera size={12} /> Photo added</span><span className="capture-location"><MapPin size={11} /> Location pinned</span></div>
+                  <div className="step-preview capture-preview"><img src={publicImage("road-pothole.svg")} alt="Example photo of a pothole on a city road" /><span className="capture-chip"><Camera size={12} /> Photo added</span><span className="capture-location"><MapPin size={11} /> Location pinned</span></div>
                   <span className="step-link">YOU’RE THE EYES ON THE GROUND</span>
                 </article>
                 <article className="step-card">
@@ -500,7 +501,7 @@ function App() {
                   <h3>Track it to resolution</h3>
                   <p>Follow every status change, see resolution proof and let your civic team know how they did.</p>
                   <div className="step-preview tracking-preview">
-                    <div className="tracking-proof-pair"><span className="tracking-proof"><img src="/images/road-pothole.svg" alt="Road before repair" /><small>BEFORE</small></span><ArrowRight size={14} className="tracking-arrow" /><span className="tracking-proof"><img src="/images/road-repaired.svg" alt="Road after repair" /><small>AFTER</small></span></div>
+                    <div className="tracking-proof-pair"><span className="tracking-proof"><img src={publicImage("road-pothole.svg")} alt="Road before repair" /><small>BEFORE</small></span><ArrowRight size={14} className="tracking-arrow" /><span className="tracking-proof"><img src={publicImage("road-repaired.svg")} alt="Road after repair" /><small>AFTER</small></span></div>
                     <div className="tracking-status"><CheckCircle2 size={13} /><span><strong>Issue resolved</strong><small>Verified by civic team</small></span><BadgeCheck size={14} className="tracking-verified" /></div>
                   </div>
                   <span className="step-link">CLOSED LOOP. REAL ACCOUNTABILITY.</span>
