@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Streetlight on a neighbourhood road</title>
+  <desc id="desc">Illustration of a glowing streetlight illuminating a quiet neighbourhood road at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#233b67"/>
+      <stop offset=".62" stop-color="#788fa9"/>
+      <stop offset="1" stop-color="#f2bc78"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#68717c"/>
+      <stop offset="1" stop-color="#27313c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe4a0" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffd67d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="730" cy="96" r="34" fill="#fff0bf" opacity=".75"/>
+  <path d="M0 222h960v44H0z" fill="#38475b"/>
+  <g fill="#25364b">
+    <path d="M0 139h112v127H0zm120 31h96v96h-96zm628-40h102v136H748zm112 29h100v107H860z"/>
+  </g>
+  <g fill="#f5c984" opacity=".72">
+    <path d="M17 158h16v22H17zm31 0h16v22H48zm31 0h16v22H79zm-62 39h16v21H17zm31 0h16v21H48z"/>
+    <path d="M768 157h17v23h-17zm34 0h17v23h-17zm-34 40h17v22h-17zm34 0h17v22h-17zm84-11h17v23h-17zm34 0h17v23h-17z"/>
+  </g>
+  <path d="M0 266h960v154H0z" fill="url(#road)"/>
+  <path d="M-20 420l334-154h73L200 420zm1000 0L602 266h75l322 154z" fill="#89929a" opacity=".3"/>
+  <path d="M454 292h44l8 24h-60zm-22 66h89l9 27h-108z" fill="#e8d79a" opacity=".8"/>
+  <ellipse cx="433" cy="268" rx="270" ry="155" fill="url(#glow)"/>
+  <path d="M610 64v208m0-208c0-22 11-32 31-32h63" fill="none" stroke="#18283c" stroke-width="13" stroke-linecap="round"/>
+  <path d="M693 29h26l11 16h-48z" fill="#ffe2a1"/>
+  <path d="M683 43h49v8h-49z" fill="#293b50"/>
+  <path d="M609 272h-15m31 0h-32" stroke="#18283c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M155 265v-45m0 8c-14-13-26-12-36-5 10 16 22 20 36 13m0-19c12-15 25-17 36-10-7 16-19 22-36 18" fill="none" stroke="#1b433e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M825 265v-55m0 9c-14-13-26-12-36-5 10 16 22 20 36 13m0-19c12-15 25-17 36-10-7 16-19 22-36 18" fill="none" stroke="#1b433e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="610" cy="57" r="7" fill="#fff1ba"/>
+</svg>

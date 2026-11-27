@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Broken streetlight at dusk</title>
+  <desc id="desc">Illustration of a streetlight switched off over a dim neighbourhood road.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#1b2c4b"/>
+      <stop offset=".68" stop-color="#536981"/>
+      <stop offset="1" stop-color="#bd9372"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#525e6b"/>
+      <stop offset="1" stop-color="#202a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="730" cy="96" r="34" fill="#d7dfed" opacity=".5"/>
+  <path d="M0 222h960v44H0z" fill="#303c4d"/>
+  <g fill="#202c3e">
+    <path d="M0 139h112v127H0zm120 31h96v96h-96zm628-40h102v136H748zm112 29h100v107H860z"/>
+  </g>
+  <g fill="#c6a579" opacity=".42">
+    <path d="M17 158h16v22H17zm31 0h16v22H48zm31 0h16v22H79zm-62 39h16v21H17z"/>
+    <path d="M768 157h17v23h-17zm34 0h17v23h-17zm-34 40h17v22h-17zm84-11h17v23h-17z"/>
+  </g>
+  <path d="M0 266h960v154H0z" fill="url(#road)"/>
+  <path d="M-20 420l334-154h73L200 420zm1000 0L602 266h75l322 154z" fill="#89929a" opacity=".22"/>
+  <path d="M454 292h44l8 24h-60zm-22 66h89l9 27h-108z" fill="#b9b8a5" opacity=".45"/>
+  <path d="M610 64v208m0-208c0-22 11-32 31-32h63" fill="none" stroke="#17253a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M693 29h26l11 16h-48z" fill="#3c4653"/>
+  <path d="M683 43h49v8h-49z" fill="#1c2a3d"/>
+  <path d="M609 272h-15m31 0h-32" stroke="#17253a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M155 265v-45m0 8c-14-13-26-12-36-5 10 16 22 20 36 13m0-19c12-15 25-17 36-10-7 16-19 22-36 18" fill="none" stroke="#183b38" stroke-width="8" stroke-linecap="round"/>
+  <path d="M825 265v-55m0 9c-14-13-26-12-36-5 10 16 22 20 36 13m0-19c12-15 25-17 36-10-7 16-19 22-36 18" fill="none" stroke="#183b38" stroke-width="8" stroke-linecap="round"/>
+  <path d="M735 53l15 7-11 13 14 7" fill="none" stroke="#ea9a64" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

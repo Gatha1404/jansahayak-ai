@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Repaired city road</title>
+  <desc id="desc">Illustration of a smooth, repaired road with clear lane markings.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9d8e8"/>
+      <stop offset="1" stop-color="#e7eee6"/>
+    </linearGradient>
+    <linearGradient id="asphalt" x2="0" y2="1">
+      <stop stop-color="#606d79"/>
+      <stop offset="1" stop-color="#303b47"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="790" cy="72" r="36" fill="#f7d893" opacity=".8"/>
+  <path d="M0 195h960v40H0z" fill="#aab9ae"/>
+  <g fill="#819398">
+    <path d="M26 94h100v141H26z"/><path d="M144 125h76v110h-76z"/>
+    <path d="M238 82h115v153H238z"/><path d="M376 115h94v120h-94z"/>
+    <path d="M496 93h112v142H496z"/><path d="M630 128h82v107h-82z"/>
+    <path d="M735 87h103v148H735z"/><path d="M859 119h78v116h-78z"/>
+  </g>
+  <g fill="#dbe7dc" opacity=".9">
+    <path d="M40 112h14v18H40zm28 0h14v18H68zm28 0h14v18H96zm-56 34h14v18H40zm28 0h14v18H68zm28 0h14v18H96z"/>
+    <path d="M254 101h17v20h-17zm33 0h17v20h-17zm33 0h17v20h-17zm-66 37h17v20h-17zm33 0h17v20h-17zm33 0h17v20h-17z"/>
+    <path d="M514 111h17v20h-17zm33 0h17v20h-17zm33 0h17v20h-17zm-66 37h17v20h-17zm33 0h17v20h-17zm33 0h17v20h-17z"/>
+    <path d="M753 108h16v19h-16zm31 0h16v19h-16zm31 0h16v19h-16zm-62 36h16v19h-16zm31 0h16v19h-16zm31 0h16v19h-16z"/>
+  </g>
+  <path d="M0 228h960v192H0z" fill="url(#asphalt)"/>
+  <path d="M0 243h960" stroke="#d6ddd4" stroke-width="3" opacity=".55"/>
+  <path d="M106 420l226-192h54L255 420zm548 0L502 228h55l256 192z" fill="#76818b" opacity=".35"/>
+  <path d="M430 278h100l9 23H421zm-38 85h176l10 27H382z" fill="#f0dc9d" opacity=".92"/>
+  <path d="M66 233v-38m0 8c-13-12-24-11-33-4 9 15 20 18 33 12m0-16c11-14 23-16 34-10-6 15-17 21-34 17" fill="none" stroke="#4d7563" stroke-width="7" stroke-linecap="round"/>
+  <path d="M887 237v-48m0 9c-14-13-26-12-36-5 10 16 22 20 36 13m0-19c12-15 25-17 36-10-7 16-19 22-36 18" fill="none" stroke="#4d7563" stroke-width="7" stroke-linecap="round"/>
+  <path d="M135 337h197m405 0h90" stroke="#bec8c8" stroke-width="3" opacity=".45"/>
+</svg>
